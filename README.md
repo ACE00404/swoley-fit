@@ -33,7 +33,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/swoley-fit.git
+git clone https://github.com/ACE00404/swoley-fit.git
 cd swoley-fit
 
 # Install dependencies
